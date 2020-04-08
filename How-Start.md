@@ -1,4 +1,4 @@
-### 1. We start with you downloading and installing the programs you need and packing them
+### 1. We start with you downloading and installing the programs and package you need
 ***
 * IDE [ a suitable web IDE for our project e.g. [PhpStorm](https://www.jetbrains.com/de-de/phpstorm/) or [Vs Code](https://code.visualstudio.com/) ]
 * [Git](https://git-scm.com/downloads) [ if not available in IDE ]
