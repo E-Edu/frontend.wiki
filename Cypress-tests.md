@@ -1,5 +1,5 @@
 # Important:
-* Please write for your created pages and components tests
+* Please write for your created pages and components a tests
 * Please look up here how to write them
 * Test your app before making a pull request
 # How to run the tests:
