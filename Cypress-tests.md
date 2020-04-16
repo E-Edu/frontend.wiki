@@ -3,6 +3,7 @@
 * Please look up here how to write them
 * Test your app before making a pull request
 # How to run the tests:
+* Start your localhost with `npm start`
 * To run all tests: `npm run test:run`
 * To open cypress and select a specific test: `npm run test:open`
 
